@@ -572,13 +572,13 @@ function generateHeuristicAnalysis(signals: any): string {
   if (score >= 75) {
     recommendation = 'STRONG BUY';
     bias = 'aggressive bullish breakout conviction';
-  } else if (score >= 60) {
+  } else if (score >= 65) {
     recommendation = 'BUY';
     bias = 'moderate bullish development';
   } else if (score <= 25) {
     recommendation = 'STRONG SELL';
     bias = 'aggressive bearish breakdown structure';
-  } else if (score <= 40) {
+  } else if (score <= -65) {
     recommendation = 'SELL';
     bias = 'moderate bearish distribution';
   }
