@@ -244,7 +244,7 @@ let tradingConfig = {
   enableShorts: true,
   buyThreshold: parseEnvThreshold(process.env.BUY_THRESHOLD, 65),
   sellThreshold: 25, // For EXIT LONG
-  shortEntryThreshold: parseEnvThreshold(process.env.SHORT_ENTRY_THRESHOLD, 65),
+  shortEntryThreshold: parseEnvThreshold(process.env.SHORT_ENTRY_THRESHOLD, -65),
   shortExitThreshold: 75, // For EXIT SHORT
   cooldownMinutes: 15,
   trailingStopPct: 1.0,
